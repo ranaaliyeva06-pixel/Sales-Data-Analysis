@@ -1,13 +1,13 @@
-```csv
+
 order_id,order_date,customer_id,customer_name,region,product,category,quantity,unit_price,amount
 1001,09.02.2026,C002,Aysel Əliyeva,Baku,Gaming Monitor,Monitors,4,338.36,1353.44
 1002,08.03.2026,C014,Zəhra Səfərova,Mingachevir,Phone,Smartphones,1,968.49,968.49
 1003,12.01.2026,C015,Anar Vəliyev,Sumqayit,Gaming Monitor,Monitors,3,317.46,952.38
-1004,06.02.2026,C008,Fidan Cəfərova,Mingachevir,Phone,Smartphones,5,920.72,4603.60
+1004,06.02.2026,C008,Fidan Cəfərova,Mingachevir,Phone,Smartphones,5,920.72,4603.6
 1005,21.01.2026,C011,Rəşad Məmmədli,Mingachevir,Gaming Headset,Audio,3,121.05,363.15
-1006,15.01.2026,C002,Aysel Əliyeva,Mingachevir,Mechanical Keyboard,Accessories,5,56.16,280.80
+1006,15.01.2026,C002,Aysel Əliyeva,Mingachevir,Mechanical Keyboard,Accessories,5,56.16,280.8
 1007,29.03.2026,C015,Anar Vəliyev,Sumqayit,Gaming Headset,Audio,1,127.55,127.55
-1008,14.02.2026,C016,Arzu Babayeva,Baku,Gaming Monitor,Monitors,1,318.30,318.30
+1008,14.02.2026,C016,Arzu Babayeva,Baku,Gaming Monitor,Monitors,1,318.3,318.3
 1009,03.03.2026,C011,Rəşad Məmmədli,Ganja,Laptop,Computers,4,1558.74,6234.96
 1010,07.01.2026,C020,Lalə Rəhimova,Ganja,Gaming Headset,Audio,2,117.51,235.02
 1011,12.01.2026,C016,Arzu Babayeva,Ganja,Phone,Smartphones,3,896.50,2689.50
@@ -100,4 +100,3 @@ order_id,order_date,customer_id,customer_name,region,product,category,quantity,u
 1098,16.01.2026,C019,Fuad Əliyev,Mingachevir,Gaming Monitor,Monitors,1,343.49,343.49
 1099,12.03.2026,C009,Kamran Abbasov,Mingachevir,Gaming Mouse,Accessories,3,36.65,109.95
 1100,05.01.2026,C019,Fuad Əliyev,Baku,Laptop,Computers,2,1521.62,3043.24
-```
