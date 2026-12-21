@@ -1,3 +1,4 @@
+```csv
 order_id,order_date,customer_id,customer_name,region,product,category,quantity,unit_price,amount
 1001,09.02.2026,C002,Aysel Əliyeva,Baku,Gaming Monitor,Monitors,4,338.36,1353.44
 1002,08.03.2026,C014,Zəhra Səfərova,Mingachevir,Phone,Smartphones,1,968.49,968.49
@@ -40,4 +41,63 @@ order_id,order_date,customer_id,customer_name,region,product,category,quantity,u
 1039,23.02.2026,C009,Kamran Abbasov,Baku,Gaming Headset,Audio,4,110.84,443.36
 1040,06.01.2026,C020,Lalə Rəhimova,Baku,Gaming Headset,Audio,3,125.43,376.29
 1041,14.02.2026,C006,Leyla İsmayılova,Baku,Gaming Headset,Audio,4,128.41,513.64
-1042,27
+1042,27.03.2026,C012,Sevinc Əhmədova,Ganja,Gaming Mouse,Accessories,3,33.70,101.10
+1043,09.02.2026,C011,Rəşad Məmmədli,Ganja,Gaming Mouse,Accessories,5,32.32,161.60
+1044,28.01.2026,C017,Emin Qasımov,Sumqayit,Laptop,Computers,5,1413.66,7068.30
+1045,02.03.2026,C007,Orxan Hüseynov,Baku,Laptop,Computers,4,1447.50,5790.00
+1046,29.01.2026,C014,Zəhra Səfərova,Baku,Gaming Monitor,Monitors,4,333.75,1335.00
+1047,21.01.2026,C013,Tural İbrahimov,Baku,Mechanical Keyboard,Accessories,5,50.93,254.65
+1048,11.02.2026,C012,Sevinc Əhmədova,Mingachevir,Gaming Mouse,Accessories,2,36.85,73.70
+1049,27.03.2026,C020,Lalə Rəhimova,Sumqayit,Phone,Smartphones,2,869.89,1739.78
+1050,17.01.2026,C011,Rəşad Məmmədli,Baku,Mechanical Keyboard,Accessories,2,58.84,117.68
+1051,09.02.2026,C011,Rəşad Məmmədli,Baku,Laptop,Computers,2,1618.17,3236.34
+1052,21.01.2026,C018,Samirə Nəcəfova,Mingachevir,Laptop,Computers,4,1593.79,6375.16
+1053,29.01.2026,C003,Murad Həsənov,Ganja,Gaming Mouse,Accessories,3,36.52,109.56
+1054,08.03.2026,C014,Zəhra Səfərova,Sumqayit,Gaming Headset,Audio,2,112.21,224.42
+1055,26.03.2026,C008,Fidan Cəfərova,Baku,Phone,Smartphones,1,862.70,862.70
+1056,09.03.2026,C003,Murad Həsənov,Baku,Laptop,Computers,5,1416.79,7083.95
+1057,20.03.2026,C008,Fidan Cəfərova,Ganja,Gaming Mouse,Accessories,4,33.30,133.20
+1058,14.02.2026,C007,Orxan Hüseynov,Sumqayit,Mechanical Keyboard,Accessories,4,59.15,236.60
+1059,02.01.2026,C009,Kamran Abbasov,Ganja,Laptop,Computers,5,1435.12,7175.60
+1060,27.01.2026,C003,Murad Həsənov,Sumqayit,Laptop,Computers,4,1409.24,5636.96
+1061,22.02.2026,C019,Fuad Əliyev,Mingachevir,Gaming Monitor,Monitors,4,304.63,1218.52
+1062,16.03.2026,C017,Emin Qasımov,Baku,Laptop,Computers,4,1557.36,6229.44
+1063,25.03.2026,C009,Kamran Abbasov,Mingachevir,Laptop,Computers,3,1475.42,4426.26
+1064,29.01.2026,C007,Orxan Hüseynov,Mingachevir,Laptop,Computers,3,1539.09,4617.27
+1065,25.03.2026,C011,Rəşad Məmmədli,Sumqayit,Phone,Smartphones,5,831.58,4157.90
+1066,07.03.2026,C012,Sevinc Əhmədova,Baku,Laptop,Computers,4,1405.42,5621.68
+1067,28.03.2026,C015,Anar Vəliyev,Baku,Gaming Headset,Audio,1,121.84,121.84
+1068,27.02.2026,C019,Fuad Əliyev,Mingachevir,Gaming Monitor,Monitors,5,318.33,1591.65
+1069,10.01.2026,C017,Emin Qasımov,Ganja,Laptop,Computers,4,1579.06,6316.24
+1070,10.03.2026,C016,Arzu Babayeva,Sumqayit,Gaming Headset,Audio,2,120.59,241.18
+1071,24.02.2026,C019,Fuad Əliyev,Baku,Mechanical Keyboard,Accessories,4,54.23,216.92
+1072,28.03.2026,C008,Fidan Cəfərova,Mingachevir,Mechanical Keyboard,Accessories,3,56.34,169.02
+1073,23.01.2026,C006,Leyla İsmayılova,Mingachevir,Gaming Headset,Audio,3,114.94,344.82
+1074,21.03.2026,C015,Anar Vəliyev,Baku,Mechanical Keyboard,Accessories,5,51.53,257.65
+1075,14.01.2026,C010,Günel Kərimova,Ganja,Gaming Mouse,Accessories,2,36.82,73.64
+1076,23.02.2026,C007,Orxan Hüseynov,Baku,Mechanical Keyboard,Accessories,1,58.70,58.70
+1077,14.01.2026,C004,Nigar Quliyeva,Sumqayit,Phone,Smartphones,3,844.63,2533.89
+1078,16.03.2026,C001,Əli Məmmədov,Baku,Gaming Monitor,Monitors,1,303.34,303.34
+1079,03.03.2026,C009,Kamran Abbasov,Mingachevir,Gaming Mouse,Accessories,3,34.40,103.20
+1080,13.03.2026,C007,Orxan Hüseynov,Mingachevir,Mechanical Keyboard,Accessories,3,58.30,174.90
+1081,17.01.2026,C011,Rəşad Məmmədli,Baku,Laptop,Computers,3,1436.82,4310.46
+1082,26.01.2026,C005,Elvin Rzayev,Baku,Gaming Mouse,Accessories,3,34.53,103.59
+1083,17.02.2026,C001,Əli Məmmədov,Baku,Gaming Headset,Audio,5,112.35,561.75
+1084,04.03.2026,C017,Emin Qasımov,Baku,Laptop,Computers,1,1601.96,1601.96
+1085,23.03.2026,C017,Emin Qasımov,Ganja,Mechanical Keyboard,Accessories,5,59.22,296.10
+1086,25.02.2026,C017,Emin Qasımov,Mingachevir,Gaming Mouse,Accessories,4,35.80,143.20
+1087,18.02.2026,C015,Anar Vəliyev,Mingachevir,Laptop,Computers,5,1503.41,7517.05
+1088,03.03.2026,C018,Samirə Nəcəfova,Sumqayit,Mechanical Keyboard,Accessories,3,53.99,161.97
+1089,13.01.2026,C005,Elvin Rzayev,Baku,Phone,Smartphones,1,896.81,896.81
+1090,15.02.2026,C009,Kamran Abbasov,Ganja,Gaming Mouse,Accessories,2,34.26,68.52
+1091,04.02.2026,C015,Anar Vəliyev,Baku,Phone,Smartphones,3,926.75,2780.25
+1092,18.03.2026,C006,Leyla İsmayılova,Ganja,Gaming Monitor,Monitors,5,341.32,1706.60
+1093,18.02.2026,C016,Arzu Babayeva,Ganja,Phone,Smartphones,3,950.19,2850.57
+1094,10.03.2026,C014,Zəhra Səfərova,Sumqayit,Phone,Smartphones,5,904.71,4523.55
+1095,08.03.2026,C002,Aysel Əliyeva,Sumqayit,Phone,Smartphones,1,857.15,857.15
+1096,27.03.2026,C014,Zəhra Səfərova,Sumqayit,Gaming Mouse,Accessories,5,32.94,164.70
+1097,07.03.2026,C013,Tural İbrahimov,Sumqayit,Laptop,Computers,4,1400.28,5601.12
+1098,16.01.2026,C019,Fuad Əliyev,Mingachevir,Gaming Monitor,Monitors,1,343.49,343.49
+1099,12.03.2026,C009,Kamran Abbasov,Mingachevir,Gaming Mouse,Accessories,3,36.65,109.95
+1100,05.01.2026,C019,Fuad Əliyev,Baku,Laptop,Computers,2,1521.62,3043.24
+```
