@@ -1,29 +1,47 @@
-# Satış məlumatlarının analizi — müsahibə üçün praktika
+# Satış Məlumatlarının Təhlili
 
-Bu qovluqda eyni nümunə satış məlumatları ilə Python, SQL və Excel məşqləri var.
+Bu layihədə satış məlumatları Python, SQL və Excel vasitəsilə təhlil edilmişdir. Layihənin əsas məqsədi satış göstəricilərini araşdırmaq, məhsul və regionlar üzrə müqayisələr aparmaq və məlumatlardan faydalı nəticələr əldə etməkdir.
 
-## Fayllar
-- `sales.csv` — 100 sifarişdən ibarət əsas dataset.
-- `customers.csv` — müştəri cədvəli (JOIN məşqi).
-- `products.csv` — məhsul cədvəli (JOIN məşqi).
-- `sales_analysis.ipynb` — Python/Pandas analizi.
-- `sales_queries.sql` — SQL sorğuları (SQLite sintaksisi).
-- `sales_analysis.xlsx` — Excel faylı: xam məlumat, VLOOKUP nümunəsi və region/məhsul üzrə formula əsaslı xülasə və qrafik.
+## Layihənin faylları
 
-## Necə hazırlaşmalı?
-1. `sales_analysis.ipynb` faylını Jupyter Lab və ya Jupyter Notebook-da aç. CSV fayllarını notebook ilə eyni qovluqda saxla. Hüceyrələri yuxarıdan aşağı işə sal.
-2. Excel faylında `Sales Data` vərəqini yoxla. `Customer Lookup` vərəqində E3 xanasındakı müştəri ID-sini dəyişərək VLOOKUP nəticəsinə bax. `Summary` vərəqində region və məhsul üzrə xülasə var.
-3. SQL faylını oxu. SQL sorğularını işlətmək istəyirsənsə, CSV fayllarını SQLite bazasına `sales`, `customers`, `products` adları ilə import et. Sonra sorğuları ardıcıl icra et.
+- **sales.csv** – Satış sifarişləri və satış məbləğləri haqqında məlumatlar.
+- **customers.csv** – Müştərilərə aid məlumatlar.
+- **products.csv** – Məhsullar haqqında məlumatlar.
+- **sales_analysis.ipynb** – Python vasitəsilə məlumatların təhlili.
+- **sales_queries.sql** – Məlumatlar üzərində SQL sorğuları.
+- **sales_analysis.xlsx** – Excel vasitəsilə aparılmış təhlillər.
 
-## Müsahibədə necə təqdim etməli?
-Bu materialı “müsahibəyə hazırlıq üçün hazırladığım nümunə praktika layihəsi” kimi təqdim et. Əvvəlki CV-dəki təcrübə kimi göstərmə. Dataset sintetikdir, real şirkət məlumatı deyil.
+## İstifadə olunan alətlər
 
-## Özün cavablandır
-- Ümumi satış məbləğini necə hesabladın?
-- Hansı regionda satış daha yüksəkdir?
-- `GROUP BY` nə edir?
-- `JOIN` üçün hansı sütunlardan istifadə etdin?
-- `VLOOKUP`-da sonuncu arqument `FALSE` nə deməkdir?
-- Pivot Table ilə hansı xülasəni qurmaq olar?
+- Python
+- Pandas
+- Matplotlib
+- SQL (SQLite)
+- Microsoft Excel
 
-Qeyd: Excel faylında Pivot Table-a bənzər formula əsaslı xülasə və diaqram var; real Pivot Table yaratmaq üçün Excel-də Insert → PivotTable istifadə et.
+## Layihə çərçivəsində görülən işlər
+
+- Məlumatların ilkin araşdırılması və strukturunun yoxlanılması.
+- Boş dəyərlərin müəyyən edilməsi.
+- Ümumi və orta satış məbləğinin hesablanması.
+- Regionlar və məhsullar üzrə satışların müqayisəsi.
+- Aylıq satış göstəricilərinin təhlili.
+- SQL vasitəsilə cədvəllərin birləşdirilməsi (JOIN).
+- Excel-də VLOOKUP funksiyasından istifadə.
+- Satış məlumatlarının qruplaşdırılması və ümumiləşdirilməsi.
+
+## Layihənin işə salınması
+
+Python kodlarını işlətmək üçün aşağıdakı kitabxanalar quraşdırılmalıdır:
+
+```bash
+pip install pandas matplotlib jupyter
+```
+
+Daha sonra `sales_analysis.ipynb` faylını Jupyter Notebook və ya JupyterLab vasitəsilə açaraq kodları icra etmək mümkündür.
+
+SQL sorğuları SQLite mühitində, Excel faylı isə Microsoft Excel proqramında açıla bilər.
+
+## Məlumat bazası
+
+Layihədə təhlil və praktika məqsədilə hazırlanmış nümunə satış məlumatlarından istifadə olunmuşdur.
