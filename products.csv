@@ -1,7 +1,21 @@
-﻿product,category,base_price
+product,category,base_price
 Laptop,Electronics,1500
 Phone,Electronics,900
 Headphones,Accessories,120
 Mouse,Accessories,35
 Monitor,Electronics,320
 Keyboard,Accessories,55
+Tablet,Electronics,650
+Smart Watch,Electronics,250
+Printer,Electronics,280
+Webcam,Accessories,75
+USB Flash Drive,Accessories,20
+External Hard Drive,Storage,110
+SSD,Storage,95
+Office Chair,Furniture,180
+Office Desk,Furniture,350
+Bookshelf,Furniture,140
+Desk Lamp,Home,45
+Coffee Maker,Home,85
+Backpack,Accessories,60
+Wireless Speaker,Electronics,130
